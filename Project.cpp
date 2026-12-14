@@ -1,5 +1,5 @@
 
-#include "project.h"
+#include "Project.h"
 #include <fstream>
 #include <sstream>
 // Person Class

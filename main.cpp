@@ -1,4 +1,4 @@
-#include "project.h"
+#include "Project.h"
 int main() {
     GameManager game;
     int choice;

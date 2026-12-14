@@ -1,0 +1,12 @@
+THE LAST CLUE - تشغيل اللعبة في VS Code
+
+1) فكّي ضغط المجلد بالكامل، ولا تنقلي ملفات exe وحدها.
+2) افتحي مجلد Detective-oop-project نفسه في VS Code (File > Open Folder).
+3) افتحي Terminal واكتبي: g++ --version
+4) من قائمة Terminal > Run Build Task أو Ctrl+Shift+B اختاري build GUI (g++).
+5) بعد نجاح البناء: Terminal > Run Task > run GUI.
+
+مهم: المشروع يحتاج MinGW-w64 64-bit متوافق مع مكتبات SFML الموجودة داخل SFML/SFML-2.6.1.
+لو ظهر cannot find -lsfml أو file format not recognized، فغالباً نسخة MinGW عندك لا تطابق مكتبات SFML المرفقة.
+ملفات SFML الصحيحة موجودة داخل SFML/SFML-2.6.1/include و lib و bin.
+لا تفتحي ملف exe من داخل ZIP؛ فكّي الضغط أولاً.

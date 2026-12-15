@@ -1,0 +1,10 @@
+The Last Clue uses the DejaVu font family (DejaVu Sans, DejaVu Sans Bold,
+DejaVu Serif, DejaVu Serif Bold), the same fonts as the original desktop game.
+
+DejaVu fonts are free software. They are based on Bitstream Vera (copyright
+Bitstream, Inc.) with changes that are in the public domain, and may be used,
+copied, modified and redistributed, including in web pages, under the DejaVu
+Fonts License. Full license text: https://dejavu-fonts.github.io/License.html
+
+The files in this folder are subsets (Latin characters only) converted to WOFF2
+so the page loads quickly.
